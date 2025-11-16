@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Travel Management</title>
+<style>
+body{
+    font-family: Arial;
+    margin:0;
+    padding:0;
+    background:#f4f4f4;
+}
+nav{
+    background:#0b70d0;
+    padding:15px;
+    color:white;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:15px;
+    font-size:15px;
+}
+.page{
+    display:none;
+    padding:20px;
+}
+.active{
+    display:block;
+}
+.box{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    width:80%;
+    margin:auto;
+    margin-top:20px;
+}
+input,button,textarea{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+button{
+    background:#0b70d0;
+    color:white;
+    border:none;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#" onclick="show('home')">Home</a>
+<a href="#" onclick="show('flight')">Flight Booking</a>
+<a href="#" onclick="show('hotel')">Hotel Booking</a>
+<a href="#" onclick="show('train')">Train Booking</a>
+<a href="#" onclick="show('packages')">Packages</a>
+<a href="#" onclick="show('cab')">Cab Booking</a>
+<a href="#" onclick="show('plan')">Plan Your Trip</a>
+<a href="#" onclick="show('about')">About</a>
+<a href="#" onclick="show('contact')">Contact Us</a>
+</nav>
+
+<div id="home" class="page active">
+    <div class="box">
+        <h2>Welcome</h2>
+        <p>Plan your travel easily and quickly.</p>
+    </div>
+</div>
+
+<div id="flight" class="page">
+    <div class="box">
+        <h2>Flight Booking</h2>
+        <input placeholder="From">
+        <input placeholder="To">
+        <input type="date">
+        <button>Search Flights</button>
+    </div>
+</div>
+
+<div id="hotel" class="page">
+    <div class="box">
+        <h2>Hotel Booking</h2>
+        <input placeholder="City">
+        <input type="date" placeholder="Check-in">
+        <input type="date" placeholder="Check-out">
+        <button>Search Hotels</button>
+    </div>
+</div>
+
+<div id="train" class="page">
+    <div class="box">
+        <h2>Train Booking</h2>
+        <input placeholder="From">
+        <input placeholder="To">
+        <input type="date">
+        <button>Search Trains</button>
+    </div>
+</div>
+
+<div id="packages" class="page">
+    <div class="box">
+        <h2>Packages</h2>
+        <p>Popular Travel Packages:</p>
+        <ul>
+            <li>Goa – 3 Days</li>
+            <li>Kashmir – 5 Days</li>
+            <li>Kerala – 4 Days</li>
+        </ul>
+    </div>
+</div>
+
+<div id="cab" class="page">
+    <div class="box">
+        <h2>Cab Booking</h2>
+        <input placeholder="Pickup Location">
+        <input placeholder="Drop Location">
+        <input type="time" placeholder="Pickup Time">
+        <button>Book Cab</button>
+    </div>
+</div>
+
+<div id="plan" class="page">
+    <div class="box">
+        <h2>Plan Your Trip</h2>
+        <input placeholder="Destination">
+        <input placeholder="Budget">
+        <textarea placeholder="Tell us your travel preferences"></textarea>
+        <button>Submit Plan</button>
+    </div>
+</div>
+
+<div id="about" class="page">
+    <div class="box">
+        <h2>About</h2>
+        <p>We make travel planning simple and stress-free for everyone.</p>
+    </div>
+</div>
+
+<div id="contact" class="page">
+    <div class="box">
+        <h2>Contact Us</h2>
+        <input placeholder="Name">
+        <input placeholder="Email">
+        <textarea placeholder="Message"></textarea>
+        <button>Send</button>
+    </div>
+</div>
+
+<script>
+function show(id){
+    var pages=document.getElementsByClassName("page");
+    for(var i=0;i<pages.length;i++){
+        pages[i].classList.remove("active");
+    }
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
